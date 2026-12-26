@@ -20,22 +20,8 @@ for y in range(180):
         pixels[x, y] = 118 + (seed % 28)
 grain.convert("RGB").save(ASSETS / "grain.png")
 
-vcard = "\r\n".join(
-    [
-        "BEGIN:VCARD",
-        "VERSION:3.0",
-        "N:Düzen;Salih;;;",
-        "FN:Salih Düzen",
-        "ORG:D3M",
-        "TEL;TYPE=CELL:2409810959",
-        "EMAIL;TYPE=INTERNET:salihduzen@gmail.com",
-        "END:VCARD",
-        "",
-    ]
-)
-(ROOT / "salih-duzen.vcf").write_text(vcard, encoding="utf-8")
-
-qr = segno.make(vcard, error="m")
+site = "https://d3m.io/"
+qr = segno.make(site, error="m")
 qr.save(ASSETS / "qr-contact.png", scale=14, border=2, dark="#121816", light="#ffffff")
 print("qr version", qr.version)
 print("wrote", ASSETS / "qr-contact.png")

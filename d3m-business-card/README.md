@@ -8,7 +8,7 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 - `export/d3m-card-back.png` — back
 - `export/d3m-card-preview.png` — both sides
 - `front.html`, `back.html`, `card.css` — editable source
-- `salih-duzen.vcf` — contact card encoded in the QR code
+- The single QR code opens https://d3m.io/
 
 ## Card details
 
@@ -18,7 +18,7 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 - No street address
 - Website shown on the card: d3m.io
 - Logo source: https://d3m.io/assets/images/d3m-logo-light.png
-- QR opens the contact card with the name, phone, and Gmail address
+- QR opens https://d3m.io/
 
 ## Divisions
 

@@ -87,11 +87,21 @@ html, body {
 }
 
 .front-name {
-  margin-top: 18px;
+  margin-top: 16px;
   font-weight: 500;
   font-size: 28px;
   letter-spacing: 0.04em;
   color: #f7f1e6;
+}
+
+.front-role,
+.role {
+  margin-top: 4px;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #d9d3c7;
 }
 
 .front-site {
@@ -110,10 +120,26 @@ html, body {
   color: #f7f1e6;
 }
 
+.front-qr {
+  position: absolute;
+  right: 42px;
+  top: 42px;
+  z-index: 1;
+}
+
+.front-qr img,
+.qr-block img {
+  width: 148px;
+  height: 148px;
+  background: #fff;
+  padding: 6px;
+  border: 1px solid rgba(196, 163, 106, 0.45);
+}
+
 .front-lines {
   position: absolute;
   left: 40px;
-  right: 40px;
+  right: 210px;
   bottom: 42px;
   z-index: 1;
   display: flex;
@@ -130,6 +156,10 @@ html, body {
   line-height: 1.25;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.front-line:last-child {
+  letter-spacing: 0.02em;
 }
 
 .back {
@@ -161,6 +191,10 @@ html, body {
   font-size: 24px;
   letter-spacing: 0.02em;
   color: #f7f1e6;
+}
+
+.back-identity .role {
+  margin-top: 3px;
 }
 
 .back-logo {
@@ -278,13 +312,6 @@ html, body {
   gap: 4px;
 }
 
-.qr-block img {
-  width: 84px;
-  height: 84px;
-  background: #fff;
-  padding: 4px;
-  border: 1px solid rgba(196, 163, 106, 0.45);
-}
 
 .qr-caption {
   font-weight: 500;
