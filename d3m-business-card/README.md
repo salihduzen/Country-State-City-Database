@@ -16,6 +16,8 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 - (249) 810-959
 - salihduzen@gmail.com
 - No street address
+- Website shown on the card: d3m.io
+- Logo source: https://d3m.io/assets/images/d3m-logo-light.png
 - QR opens the contact card with the name, phone, and Gmail address
 
 ## Divisions
