@@ -42,74 +42,94 @@ html, body {
 }
 
 .front {
+  background: radial-gradient(ellipse at 50% 36%, #1d2a25 0%, #121816 64%, #0c110f 100%);
+  color: #f4efe6;
+}
+
+.grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.28;
+  pointer-events: none;
+  background-image: url("assets/grain.png");
+  background-size: 180px 180px;
+  mix-blend-mode: soft-light;
+}
+
+.frame {
+  position: absolute;
+  inset: 22px;
+  border: 1px solid rgba(196, 163, 106, 0.55);
+  pointer-events: none;
+}
+
+.frame::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(196, 163, 106, 0.18);
+}
+
+.front-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  padding: 28px 56px 92px;
 }
 
 .front-logo {
-  width: 520px;
+  width: 340px;
   height: auto;
 }
 
-.front-rule {
-  width: 72px;
-  height: 4px;
-  margin-top: 28px;
-  background: var(--red);
-}
-
 .front-name {
-  margin-top: 22px;
+  margin-top: 18px;
   font-weight: 500;
   font-size: 28px;
   letter-spacing: 0.04em;
-  color: var(--navy);
+  color: #f7f1e6;
 }
 
 .front-site {
-  margin-top: 10px;
+  margin-top: 8px;
   font-weight: 500;
-  font-size: 16px;
+  font-size: 15px;
   letter-spacing: 0.16em;
-  color: var(--muted);
+  color: #c4a36a;
 }
 
 .front-phone {
-  margin-top: 14px;
+  margin-top: 10px;
   font-weight: 700;
   font-size: 22px;
   letter-spacing: 0.04em;
-  color: var(--navy);
+  color: #f7f1e6;
 }
 
-.front-food {
-  margin-top: 12px;
+.front-lines {
+  position: absolute;
+  left: 40px;
+  right: 40px;
+  bottom: 42px;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.front-line {
+  flex: 1;
+  text-align: center;
+  color: rgba(244, 239, 230, 0.9);
   font-weight: 500;
   font-size: 13px;
+  line-height: 1.25;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--muted);
-}
-
-.accent {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 10px;
-  background: var(--navy);
-}
-
-.accent::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 180px;
-  height: 10px;
-  background: var(--red);
 }
 
 .back-inner {
