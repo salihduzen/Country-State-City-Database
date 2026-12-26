@@ -126,36 +126,58 @@ html, body {
   text-align: center;
   color: rgba(244, 239, 230, 0.9);
   font-weight: 500;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.25;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
+.back {
+  background: radial-gradient(ellipse at 50% 36%, #1d2a25 0%, #121816 64%, #0c110f 100%);
+  color: #f4efe6;
+}
+
 .back-inner {
+  position: relative;
+  z-index: 1;
   height: 100%;
-  padding: 28px 34px 36px;
+  padding: 22px 34px 24px;
   display: flex;
   flex-direction: column;
 }
 
-.back-top {
+.back-identity {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--line);
+  text-align: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(196, 163, 106, 0.35);
 }
 
 .person {
-  font-weight: 700;
-  font-size: 28px;
-  letter-spacing: -0.02em;
+  margin-top: 8px;
+  font-weight: 500;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  color: #f7f1e6;
 }
 
 .back-logo {
-  height: 36px;
+  height: 42px;
   width: auto;
+}
+
+.back-identity .site {
+  margin-top: 4px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: #c4a36a;
+}
+
+.back-identity .phone {
+  margin-top: 4px;
+  font-size: 22px;
 }
 
 .services {
@@ -179,19 +201,20 @@ html, body {
   top: 8px;
   bottom: 8px;
   width: 1px;
-  background: var(--line);
+  background: rgba(196, 163, 106, 0.35);
 }
 
 .icon-wrap {
-  width: 58px;
-  height: 58px;
-  margin: 0 auto 10px;
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 8px;
   border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f4f6f8;
-  color: var(--navy);
+  background: rgba(244, 239, 230, 0.08);
+  color: #f4efe6;
+  border: 1px solid rgba(196, 163, 106, 0.35);
 }
 
 .icon-wrap svg { width: 30px; height: 30px; }
@@ -201,13 +224,14 @@ html, body {
   font-size: 14px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+  color: #f7f1e6;
 }
 
 .service p {
   margin-top: 5px;
   font-size: 13px;
   line-height: 1.35;
-  color: var(--muted);
+  color: rgba(244, 239, 230, 0.72);
 }
 
 .contact {
@@ -216,7 +240,7 @@ html, body {
   align-items: flex-end;
   gap: 16px;
   padding-top: 14px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(196, 163, 106, 0.35);
 }
 
 .phone-label,
@@ -225,7 +249,7 @@ html, body {
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--red);
+  color: #c4a36a;
 }
 
 .phone {
@@ -234,7 +258,7 @@ html, body {
   font-size: 30px;
   letter-spacing: 0.01em;
   line-height: 1;
-  color: var(--navy);
+  color: #f7f1e6;
 }
 
 .email,
@@ -242,10 +266,10 @@ html, body {
   margin-top: 4px;
   font-weight: 500;
   font-size: 15px;
-  color: var(--navy);
+  color: #f4efe6;
 }
 
-.site { color: var(--muted); font-weight: 400; }
+.site { color: rgba(244, 239, 230, 0.72); font-weight: 400; }
 
 .qr-block {
   display: flex;
@@ -255,11 +279,11 @@ html, body {
 }
 
 .qr-block img {
-  width: 112px;
-  height: 112px;
+  width: 84px;
+  height: 84px;
   background: #fff;
   padding: 4px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(196, 163, 106, 0.45);
 }
 
 .qr-caption {
@@ -267,5 +291,5 @@ html, body {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: rgba(244, 239, 230, 0.72);
 }

@@ -22,6 +22,6 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 
 ## Divisions
 
-- Freeze-dried foods: packaging and sales under D3M
+- Freeze-Dried (Lyophilized): packaging and sales under D3M
 - IT service: development and website services
 - Private limo: chauffeur service
