@@ -13,7 +13,7 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 ## Card details
 
 - Salih Düzen
-- (249) 810-959
+- (240) 981-0959
 - salihduzen@gmail.com
 - No street address
 - Website shown on the card: d3m.io
@@ -22,6 +22,6 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 
 ## Divisions
 
-- Freeze-dried foods: wholesale, packing, and sales
+- Freeze-dried foods: packaging and sales under D3M
 - IT service: development and website services
 - Private limo: chauffeur service

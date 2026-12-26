@@ -76,6 +76,23 @@ html, body {
   color: var(--muted);
 }
 
+.front-phone {
+  margin-top: 14px;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+}
+
+.front-food {
+  margin-top: 12px;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .accent {
   position: absolute;
   left: 0;

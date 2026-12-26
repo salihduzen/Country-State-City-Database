@@ -27,7 +27,7 @@ vcard = "\r\n".join(
         "N:Düzen;Salih;;;",
         "FN:Salih Düzen",
         "ORG:D3M",
-        "TEL;TYPE=CELL:249810959",
+        "TEL;TYPE=CELL:2409810959",
         "EMAIL;TYPE=INTERNET:salihduzen@gmail.com",
         "END:VCARD",
         "",
