@@ -23,5 +23,5 @@ Print size: 3.5 × 2 in. Review images are exported at 2100 × 1200 px.
 ## Divisions
 
 - Freeze-dried foods: wholesale, packing, and sales
-- Software and web: development and website services
+- IT service: development and website services
 - Private limo: chauffeur service
